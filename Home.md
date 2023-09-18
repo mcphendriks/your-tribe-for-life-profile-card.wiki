@@ -21,4 +21,10 @@ De code staat op Github en heeft een live url
 <img width="500" alt="Screenshot 2023-09-18 at 09 23 54" src="https://github.com/mcphendriks/your-tribe-for-life-profile-card/assets/106346778/1387ff1c-3a2d-40e1-89eb-0afe029cf225">
 
 
+| Date | Doel| begeleid |
+| ------------- | ------------- | ------------- |
+| 11-09-2023 | Content Cell  | Content Cell  |
+| 18-09-2023  | Content Cell  | Content Cell  |
+
+
 
