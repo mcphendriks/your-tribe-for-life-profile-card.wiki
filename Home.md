@@ -13,12 +13,11 @@ Je toont aan dat je in de testfase verschillende methoden en technieken hebt ing
 De code staat op Github en heeft een live url
 
 
-# Team Lid opdracht:
+# Team Lid opdracht: 
 
-<img width="500" alt="Screenshot 2023-09-18 at 09 23 47" src="https://github.com/mcphendriks/your-tribe-for-life-profile-card/assets/106346778/84e8c5cf-562c-4bbf-8f84-82bd6b341586">
+<img width="400" alt="Screenshot 2023-09-18 at 09 23 47" src="https://github.com/mcphendriks/your-tribe-for-life-profile-card/assets/106346778/84e8c5cf-562c-4bbf-8f84-82bd6b341586">
 
-
-<img width="500" alt="Screenshot 2023-09-18 at 09 23 54" src="https://github.com/mcphendriks/your-tribe-for-life-profile-card/assets/106346778/1387ff1c-3a2d-40e1-89eb-0afe029cf225">
+<img width="400" alt="Screenshot 2023-09-18 at 09 23 54" src="https://github.com/mcphendriks/your-tribe-for-life-profile-card/assets/106346778/1387ff1c-3a2d-40e1-89eb-0afe029cf225">
 
 
 | Date | Doel| begeleid |
